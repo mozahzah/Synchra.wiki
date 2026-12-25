@@ -1,5 +1,3 @@
-# Welcome to the Synchra Wiki
-
 ## Getting Started
 
 Launch your preferred terminal and navigate to a empty working directory.  
