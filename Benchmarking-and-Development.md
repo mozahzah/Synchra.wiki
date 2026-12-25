@@ -22,15 +22,16 @@ Benchmarking is performed using the `Google Microbenchmark` library against the 
 git submodule add <optional-library-url> ThirdParty/<library>
 ```
 
-To start benchmarking `Synchra`, ensure you switch to the `master` branch:
+To start benchmarking `Synchra`, ensure you switch to the `benchmark` branch:
 ```bat
-git checkout master
+git fetch
+git switch benchmark
+git pull
 ```
 
-The `master` branch depends on submodules, so make sure to run:
+The `benchmark` branch depends on submodules, so make sure to run:
 ```bat
 git submodule update --init --recursive
-git pull
 ```
 
 1. **Generate Build Files:**  
@@ -97,9 +98,9 @@ static constexpr size_t ELEMENT_TEST_SIZE = 1 << 20;
 */
 #if MEMORY_OPERATIONS_BENCHMARK
 #define ARGS_B1 Arg(ELEMENT_TEST_SIZE)->Unit(benchmark::kMicrosecond)->UseManualTime()
-BENCHMARK_TEMPLATE(BM_IESPSCQueue_Push,     float)->ARGS_B1;
+BENCHMARK_TEMPLATE(BM_SynchraSPSCQueue_Push,     float)->ARGS_B1;
 BENCHMARK_TEMPLATE(BM_BoostSPSCQueue_Push,  float)->ARGS_B1;
-BENCHMARK_TEMPLATE(BM_IESPSCQueue_Pop,      float)->ARGS_B1;
+BENCHMARK_TEMPLATE(BM_SynchraSPSCQueue_Pop,      float)->ARGS_B1;
 BENCHMARK_TEMPLATE(BM_BoostSPSCQueue_Pop,   float)->ARGS_B1;
 #endif
 
@@ -116,7 +117,7 @@ BENCHMARK_TEMPLATE(BM_BoostSPSCQueue_Pop,   float)->ARGS_B1;
 */
 #if INTER_THREAD_LATENCY_BENCHMARK
 #define ARGS_B2 Arg(ELEMENT_TEST_SIZE)->Unit(benchmark::kMicrosecond)->UseManualTime()
-BENCHMARK_TEMPLATE(BM_IESPSCQueue_Latency,      float)->ARGS_B2;
+BENCHMARK_TEMPLATE(BM_SynchraSPSCQueue_Latency,      float)->ARGS_B2;
 BENCHMARK_TEMPLATE(BM_BoostSPSCQueue_Latency,   float)->ARGS_B2;
 #endif
 
@@ -136,7 +137,7 @@ You can select which benchmark to use by enabling or disabling the following mac
 
 In addition, `Synchra` uses templated benchmarks, and the element test type can be changed inside the `TEMPLATE_BENCHMARK` macro:
 ```cpp
-BENCHMARK_TEMPLATE(BM_IESPSCQueue_Push, <type>)->ARGS_B2;
+BENCHMARK_TEMPLATE(BM_SynchraSPSCQueue_Push, <type>)->ARGS_B2;
 ```
 
 Rebuild and run the benchmarks.

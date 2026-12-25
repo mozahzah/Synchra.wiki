@@ -19,7 +19,6 @@ Clone Synchra to the working directory.
 ```bat   
 git clone -b release https://github.com/mozahzah/Synchra.git
 cd Synchra
-git checkout release
 ```
 Synchra uses CMake as its build system. To get started, ensure you have CMake installed and follow these steps:
 
@@ -50,15 +49,15 @@ To integrate the built Synchra library into your application:
 1. **Include Synchra in Your Project:**  
     Add the Synchra directory to your application's project directory or if your application is using Git simply call:
     ```bat
-    git submodule add -b release https://github.com/mozahzah/Synchra.git ThirdParty/Synchra
-    git submodule init .
+    git submodule add https://github.com/mozahzah/Synchra.git ThirdParty/Synchra
+    git submodule update --init
     ```
 
 2. **Update `CMakeLists.txt`:**  
     In your application's `CMakeLists.txt`, include Synchra by adding:
     ```cmake
-    add_subdirectory(<path_to_Synchra>)
-    # Example: add_subdirectory(ThirdParty/Synchra)
+    add_subdirectory(ThirdParty/Synchra)
+    # or add_subdirectory(<path-to-synchra>)
     target_link_libraries(<your-target> PUBLIC Synchra)
     ```
 
