@@ -28,11 +28,11 @@ Synchra uses CMake as its build system. To get started, ensure you have CMake in
     ```
     This command creates a `./build` directory where all the CMake-generated files will be placed.
 
-2. **Build Synchra:**  
+2. **Build Synchra Demo:**  
     ```bat
     cmake --build ./build --config=Release
     ```
-    After building, you can find the library in the `./build/bin` directory named `Synchra.dll`.
+    After building, you can find the demo exe in the `./build/bin` directory named `SynchraDemo`.
 
 3. **Run the Demo:**  
     Locate and double-click `SynchraDemo.exe` in the `./build/bin/` or `./build/bin/<config>` directory or run 
