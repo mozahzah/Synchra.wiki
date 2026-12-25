@@ -1,5 +1,3 @@
-# Benchmarking Synchra
-
 <div align="center">
   <picture>
     <img src= "benchmark-demo.png">
