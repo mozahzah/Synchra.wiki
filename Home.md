@@ -1,14 +1,4 @@
-<div align="center">
-
-# Synchra
-
-</div>
-
-# Welcome to the Synchra Wiki!
-
-**Synchra** is a high-performance concurrency library providing modern concurrent data structures and other primitives.
-
-***
+# Welcome to the Synchra Wiki
 
 ## Getting Started
 

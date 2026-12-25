@@ -1,10 +1,4 @@
-<div align="center">
-
-# Synchra
-
-</div>
-
-# Benchmarking
+# Benchmarking Synchra
 
 <div align="center">
   <picture>
