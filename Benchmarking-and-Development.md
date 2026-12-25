@@ -155,7 +155,7 @@ After running a benchmark executable you can expect something like this:
 
 # Development
 
-Developing `Synchra`, whether it's adding new containers, fixing issues, or implementing bug fixes and improvements, is primarily done within the `benchmark` branch. Once the changes have been properly tested and reviewed, they are eventually merged into the `main` branch.
+Developing `Synchra`, whether it's adding new containers, fixing issues, or implementing bug fixes and improvements, is primarily done within the `benchmark` branch. Once the changes have been properly tested and reviewed, they are eventually merged into the `master` branch.
 
 We encourage contributions from the community! If you plan to submit a pull request, please ensure the following:
 
