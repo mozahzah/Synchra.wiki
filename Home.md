@@ -17,7 +17,7 @@
 Launch your preferred terminal and navigate to a empty working directory.  
 Clone Synchra to the working directory. 
 ```bat   
-git clone -b release https://github.com/mozahzah/Synchra.git
+git clone https://github.com/mozahzah/Synchra.git
 cd Synchra
 ```
 Synchra uses CMake as its build system. To get started, ensure you have CMake installed and follow these steps:
